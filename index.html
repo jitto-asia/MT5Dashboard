@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07110f">
+  <title>QuantPilot Analytics</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <header>
+      <div><span class="eyebrow">QUANTPILOT · READ-ONLY</span><h1>MT5 Analytics Dashboard</h1></div>
+      <span class="snapshot">Published snapshot</span>
+    </header>
+    <section class="notice">This GitHub Pages dashboard contains sanitized aggregate analytics only. It cannot access MT5 or start, stop, or place trades.</section>
+    <section class="metrics" id="metrics"></section>
+    <section class="panel">
+      <div class="panel-head"><div><span class="eyebrow">CLOSED MT5 TRADES</span><h2>Strategy performance</h2></div><span id="updated"></span></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Strategy</th><th>Closed</th><th>Wins</th><th>Losses</th><th>Win %</th><th>Loss %</th><th>Net P&amp;L</th></tr></thead>
+          <tbody id="strategies"></tbody>
+        </table>
+      </div>
+    </section>
+    <footer>No account numbers, broker details, credentials, positions, or order controls are published.</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
